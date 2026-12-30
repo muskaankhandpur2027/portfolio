@@ -6,6 +6,7 @@ window.PHOTOS = [
   {id:"theatre-team", section:"meet",     src:"photos/theatre-team.jpg", alt:"The theatre team posing together after a performance", cap:"the whole cast"},
   {id:"ukulele",      section:"meet",     src:"photos/ukulele.jpg",      alt:"Muskaan playing a ukulele on a lawn", cap:"four chords, no Excel"},
   {id:"tbc-stall",    section:"interval", src:"photos/stall.jpg",        alt:"The Treasure Box Club team at their pop-up stall at DLF CyberHub"},
+  {id:"thoda-sarees", section:"interval", src:"photos/thoda-sarees.webp", alt:"Two models wearing original-print Thoda Extra sarees, one cream and pink, one black and red"},
   {id:"act-1",     section:"acts",     src:"", alt:"Muskaan at KPMG"},
   {id:"act-2",     section:"acts",     src:"", alt:"Muskaan running a corporate event"},
   {id:"act-3",     section:"acts",     src:"", alt:"Muskaan at Zomato"},
