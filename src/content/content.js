@@ -50,7 +50,7 @@ window.SHOW = {
     {id:"district", co:"District by Zomato", yr:"2025–26", tag:"Promoted within a year", who:"Senior Associate, Growth & Operations",
      line:"Built the Activities category from zero: supply, weekly cadence, playbook.", m:[["100×","GMV"],["10×","order rate"],["1,000+","go-lives"]]},
     {id:"zomato", co:"Zomato", yr:"2024", who:"Associate, Retention & Workforce Operations",
-     line:"Turned customer complaints into perks and events, and scaled the support team.", m:[["15%","more repeat engagement"],["1,500+","CX team scaled"]]},
+     line:"Turned customer complaints into perks and events, and scaled the workforce.", m:[["15%","more repeat engagement"],["1,500+","CX team scaled"]]},
     {id:"grd", co:"GRD Events", yr:"2023–24", who:"Associate, Strategy & Operations",
      line:"Rebuilt vendor and key account management for corporate events.", m:[["30%","month-on-month revenue"],["50+","clients served"]]},
     {id:"kpmg", co:"KPMG India", yr:"2022–23", who:"Analyst, Governance, Risk & Compliance",

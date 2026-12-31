@@ -809,7 +809,12 @@ i.x{font:400 15px var(--sans);color:var(--cmuted);opacity:.7}
   .ccin{padding-inline:36px}
   .acts .nums{gap:12px 24px}.acts .nums b{font-size:28px}
 }
+/* the header already carries these buttons; small screens keep the ones it has no room for */
+.herobtns{display:none}
+@media (max-width:820px){.herobtns{display:flex}.herobtns [data-bill]{display:none}}
+@media (min-width:521px) and (max-width:820px){.herobtns .round{display:none}}
 @media (max-width:520px){
+  .herobtns{gap:8px;flex-wrap:nowrap}.herobtns .btn:not(.round){padding-inline:18px}.herobtns .round{flex:none}
   .bar .ib{display:none}
 }
 @media (prefers-reduced-motion:reduce){.brands{height:auto;padding-block:14px}.brands .run>div{row-gap:16px}}
@@ -862,7 +867,7 @@ i.x{font:400 15px var(--sans);color:var(--cmuted);opacity:.7}
       <p class="pitch in2" id="pitch"></p>
       <p class="lede in2" id="lede"></p>
       <div class="hstats in2" id="hstats"></div>
-      <div class="ctas in3">
+      <div class="ctas in3 herobtns">
         <a class="btn gold" data-l="email" data-ic="mail">Email me</a>
         <a class="btn" data-l="resume" data-ic="doc" target="_blank" rel="noopener">Resume</a>
         <a class="btn round" data-l="linkedin" data-ic="linkedin" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"></a>
@@ -981,7 +986,7 @@ i.x{font:400 15px var(--sans);color:var(--cmuted);opacity:.7}
   </div>
 </div>
 
-<script src="src/content/content.js?v=5"></script>
+<script src="src/content/content.js?v=6"></script>
 <script src="src/content/photos.js?v=5"></script>
 <script src="src/art/illustrations.js?v=5"></script>
 <script src="src/art/logos.js?v=5"></script>
