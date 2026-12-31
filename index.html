@@ -256,12 +256,6 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:99;opa
 .mirror .bulbs{position:absolute;inset:-9px;pointer-events:none;border-radius:18px;border:12px dotted #fff4cf;filter:drop-shadow(0 0 5px #ffcf6b) drop-shadow(0 0 14px #ffcf6b88)}
 .mirror .glass{position:relative;min-height:420px;border-radius:8px;background:linear-gradient(135deg,#4a3a37,#2b201e 60%,#3d302d);overflow:hidden}
 .mirror .glass::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,#0000 30%,#ffffff10 42%,#0000 50%);pointer-events:none}
-.ph2{position:absolute;width:44%;background:#fff;padding:8px 8px 34px;box-shadow:0 18px 30px -10px #000c;transform:rotate(var(--r));left:var(--x);top:var(--y);cursor:grab;touch-action:none;transition:transform .3s,box-shadow .3s;z-index:1}
-.ph2:hover{transform:rotate(0) scale(1.04);z-index:3}
-.ph2.drag{transition:none;cursor:grabbing;z-index:4}
-.ph2 img{aspect-ratio:4/3;object-fit:cover;width:100%;pointer-events:none}
-.ph2 span{position:absolute;left:0;right:0;bottom:7px;text-align:center;font:700 18px var(--hand);color:var(--ink)}
-.ph2::before{content:"";position:absolute;top:-10px;left:50%;width:56px;height:20px;margin-left:-28px;background:#f5ecd9bb;transform:rotate(-3deg)}
 .lip{position:absolute;right:16px;bottom:12px;font:700 26px/1 var(--hand);color:#e0475e;transform:rotate(-5deg);z-index:2;pointer-events:none;text-shadow:0 0 1px #e0475e}
 .stubs{max-width:1240px;margin:8px auto 0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .stub{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;padding:13px 18px 13px 22px;background:var(--card);color:var(--ink);border-radius:8px;-webkit-mask:radial-gradient(9px at 0 50%,#0000 98%,#000) 0 0/51% 100% no-repeat,radial-gradient(9px at 100% 50%,#0000 98%,#000) 100% 0/51% 100% no-repeat;mask:radial-gradient(9px at 0 50%,#0000 98%,#000) 0 0/51% 100% no-repeat,radial-gradient(9px at 100% 50%,#0000 98%,#000) 100% 0/51% 100% no-repeat;transition:transform .25s}
@@ -451,7 +445,6 @@ footer a{color:var(--velvet)}
   .reels,.posters,.papers,.mirror .glass{display:flex;columns:auto;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;align-items:stretch;padding-bottom:8px}
   .reels>*,.posters>*,.papers>*{flex:0 0 84%;scroll-snap-align:center;margin:0}
   .mirror .glass{padding:20px 14px}
-  .mirror .glass .ph2{flex:0 0 72%;scroll-snap-align:center;align-self:flex-start}
   .mirror .lip{display:none}
   .swipe{display:block;margin:8px 0 0;text-align:center;font:500 11px var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--deep)}
   .meet .bridge{margin-top:22px;font-size:16px}
@@ -589,7 +582,6 @@ footer a{color:var(--velvet)}
   .cast{grid-template-columns:1fr}
   .mirror{padding:22px}
   .mirror .glass{min-height:0;display:grid;gap:14px;padding:16px;background:#1d1715}
-  .ph2{position:relative;width:auto;left:auto;top:auto}
   .reels,.stubs{grid-template-columns:1fr}
   .tr .fr{height:100px}
   .tile{gap:12px;padding:14px}
@@ -722,10 +714,6 @@ i.x{font:400 15px var(--sans);color:var(--cmuted);opacity:.7}
 .meetg{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:36px;align-items:center}
 .mirror{padding:26px}
 .mirror .glass{min-height:0;height:510px;overflow:hidden}
-.ph2{width:44%;margin:0}
-.ph2.p-ukulele{width:37%}
-.ph2.p-ukulele img{aspect-ratio:3/4;object-position:50% 92%}
-.ph2 span{white-space:nowrap}
 .facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .facts div{position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
 .facts b{display:block;font:900 clamp(34px,3.6vw,50px)/1 var(--serif);color:var(--velvet)}
@@ -797,9 +785,7 @@ i.x{font:400 15px var(--sans);color:var(--cmuted);opacity:.7}
   .tr h3{min-height:0}
   .mirror{padding:16px}
   .mirror .glass{height:auto;display:flex;gap:16px;overflow-x:auto;overflow-y:hidden;padding:26px 16px 22px;scroll-padding:16px}
-  .mirror .glass .ph2,.mirror .glass .ph2.p-ukulele{flex:0 0 88%;width:auto;--r:0deg!important}
   .mirror .glass::after{display:none}
-  .ph2.p-ukulele img{aspect-ratio:4/3;object-position:50% 88%}
   .outh{margin-top:32px}.oc{flex-basis:76%}
   .stub{grid-template-columns:minmax(0,1fr) auto;gap:8px 14px;--lh:20px;padding:16px 16px 16px 22px}
   .stub .lgo{grid-column:1}.stub span{grid-column:1}.stub b{grid-column:2;grid-row:1/3}
@@ -820,9 +806,6 @@ i.x{font:400 15px var(--sans);color:var(--cmuted);opacity:.7}
 @media (prefers-reduced-motion:reduce){.brands{height:auto;padding-block:14px}.brands .run>div{row-gap:16px}}
 
 /* photo album inside the mirror pictures */
-.ph2{cursor:pointer}
-.ph2:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-.ph2 .cnt{position:absolute;left:auto;right:-9px;top:-11px;bottom:auto;z-index:2;min-width:36px;height:36px;padding:0 8px;border-radius:99px;display:grid;place-items:center;background:var(--velvet);color:var(--cream);font:700 13px var(--sans);box-shadow:0 4px 10px #0007}
 .album{width:min(980px,calc(100vw - 24px));max-width:none;max-height:calc(100dvh - 24px);margin:auto;padding:16px;border:1px solid #f0c15c55;border-radius:16px;background:#2B1A1C;color:var(--cream);overflow:hidden}
 .album::backdrop{background:#070505d9}
 .album[open]{display:flex;flex-direction:column;gap:12px}
@@ -839,7 +822,27 @@ i.x{font:400 15px var(--sans);color:var(--cmuted);opacity:.7}
 .album .ths button{padding:0;border:2px solid #0000;border-radius:8px;overflow:hidden;background:none;opacity:.6;aspect-ratio:1}
 .album .ths button[aria-current=true]{border-color:var(--gold);opacity:1}.album .ths button:hover{opacity:1}
 .album .ths img{width:100%;height:100%;object-fit:cover;display:block}
-@media (max-width:820px){.album{padding:12px}.album .bigp{height:52dvh}.album .ths{grid-template-columns:repeat(5,minmax(0,1fr))}.album .cap2{font-size:21px}.ph2 .cnt{right:4px;top:-8px}}
+@media (max-width:820px){.album{padding:12px}.album .bigp{height:52dvh}.album .ths{grid-template-columns:repeat(5,minmax(0,1fr))}.album .cap2{font-size:21px}}
+
+/* photo collage in the mirror frame: 60 columns so each row can split differently */
+#glass{display:grid;grid-template-columns:repeat(60,minmax(0,1fr));grid-template-rows:182fr 182fr 138fr;gap:0;padding:4px;height:510px;overflow:hidden;background:#1d1312}
+#glass::after{display:none}
+#glass .shot1{position:relative;margin:3.5px;min-width:0;min-height:0;padding:0;border:0;border-radius:5px;overflow:hidden;background:#3d302d;cursor:pointer}
+#glass .shot1 img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--pos,50% 50%);transition:transform .6s cubic-bezier(.2,1,.3,1)}
+#glass .shot1:hover img{transform:scale(1.05)}
+#glass .shot1:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}
+.t-play-green{grid-area:1/1/2/24}.t-trophy-vips{grid-area:1/24/2/38;--pos:50% 60%}.t-play-ribbons{grid-area:1/38/2/61}
+.t-ukulele{grid-area:2/1/3/15;--pos:50% 88%}.t-theatre-team{grid-area:2/15/3/38;--pos:50% 70%}.t-ukulele-play{grid-area:2/38/3/61;--pos:30% 50%}
+.t-trophy-script{grid-area:3/1/4/12;--pos:50% 60%}.t-theatre{grid-area:3/12/4/29}.t-play-cape{grid-area:3/29/4/45}.t-play-chorus{grid-area:3/45/4/61}
+@media (max-width:820px){#glass{height:auto;aspect-ratio:6/5;scroll-snap-type:none}}
+@media (max-width:560px){
+  #glass{aspect-ratio:5/8;grid-template-rows:127fr 100fr 100fr 84fr;padding:3px;scroll-snap-type:none}
+  #glass .shot1{margin:2.5px}
+  .t-theatre-team{grid-area:1/1/2/39}.t-ukulele{grid-area:1/39/2/61}
+  .t-play-green{grid-area:2/1/3/31}.t-play-ribbons{grid-area:2/31/3/61}
+  .t-trophy-vips{grid-area:3/1/4/17}.t-theatre{grid-area:3/17/4/45}.t-trophy-script{grid-area:3/45/4/61}
+  .t-play-cape{grid-area:4/1/5/21}.t-play-chorus{grid-area:4/21/5/41}.t-ukulele-play{grid-area:4/41/5/61}
+}
 </style>
 <script>document.documentElement.className='js'</script>
 </head>
@@ -1015,7 +1018,7 @@ i.x{font:400 15px var(--sans);color:var(--cmuted);opacity:.7}
 </dialog>
 
 <script src="src/content/content.js?v=8"></script>
-<script src="src/content/photos.js?v=8"></script>
+<script src="src/content/photos.js?v=9"></script>
 <script src="src/art/illustrations.js?v=5"></script>
 <script src="src/art/logos.js?v=5"></script>
 <script>
@@ -1099,8 +1102,8 @@ set("rhh", R.title); set("rhs", R.sub); set("rhd", LOGO("mu") + `<span>${R.sheet
 set("rhl", R.items.map(([t,u],i) => `<li ${idx(i)}><span class="bx">${ART("tick")}</span><b>${t}</b>${u ? `<a href="${u}" target="_blank" rel="noopener">See the work ↗</a>` : ""}</li>`).join(""));
 set("rht", R.tools.map(([t,l]) => `<span>${l ? LOGO(l).replace(/role="img" aria-label="[^"]*"/, 'aria-hidden="true"') : ""}${t}</span>`).join(""));
 set("meetk", C.meet.kick); set("meeth", C.meet.title); set("mnote", C.meet.mirrorNote); set("bridge", C.meet.bridge);
-const spots = [["-4deg","5%","4.5%","theatre"],["3deg","7%","50.5%","theatre-team"],["3deg","57%","22%","ukulele"]];
-set("glass", spots.map(([r,x,y,id]) => `<figure class="ph2 p-${id}" data-id="${id}" role="button" tabindex="0" aria-label="Open photo album: ${esc(P(id).cap)}" style="--r:${r};--x:${x};--y:${y}"><img src="${P(id).src}" alt="${esc(P(id).alt)}" loading="lazy"><span>${esc(P(id).cap)}</span>${P(id).more ? `<span class="cnt" aria-hidden="true">+${P(id).more.length}</span>` : ""}</figure>`).join(""));
+const collage = ["play-green","trophy-vips","play-ribbons","ukulele","theatre-team","ukulele-play","trophy-script","theatre","play-cape","play-chorus"];
+set("glass", collage.map(id => `<button type="button" class="shot1 t-${id}" data-id="${id}" aria-label="Open photo: ${esc(P(id).cap)}"><img src="${P(id).src}" alt="${esc(P(id).alt)}" loading="lazy"></button>`).join(""));
 set("facts", C.meet.facts.map(([b,t,l]) => `<div class="rv"><b class="ct">${b}</b><span>${t}</span>${l ? LOGO(l) : ""}</div>`).join(""));
 set("outt", C.meet.outsideTitle);
 set("outs", C.meet.outside.map((c,i) => { const tag = c.u ? "a" : "article"; return `<${tag} class="oc" style="--bg:${c.bg}" ${c.u ? `href="${c.u}" target="_blank" rel="noopener"` : ""}><div class="pic">${c.photo ? `<img src="${P(c.photo).src}" alt="${esc(P(c.photo).alt)}" loading="lazy">` : c.books ? `<div class="spines">${c.books.map((b,k) => `<span style="--k:${k}">${b}</span>`).join("")}</div>` : ART(c.art)}</div><div class="ot"><span class="k">${c.k}</span><h4>${c.t}</h4>${c.p ? `<p>${esc(c.p)}</p>` : ""}${c.u ? `<b class="rd">Read it ↗</b>` : ""}</div></${tag}>`; }).join(""));
@@ -1179,7 +1182,7 @@ if (fine && !still) document.querySelectorAll(".poster").forEach(p => {
 });
 
 /* ---------- photo album: opens from the mirror pictures ---------- */
-const album = $("#album"), shots = spots.flatMap(([,,,id]) => [id, ...(P(id).more || [])]);
+const album = $("#album"), shots = collage;
 let shot = 0;
 const showShot = i => {
   shot = (i + shots.length) % shots.length; const p = P(shots[shot]);
@@ -1200,22 +1203,7 @@ album.addEventListener("keydown", e => { if (e.key === "ArrowRight") showShot(sh
 { let x0 = null; const bp = album.querySelector(".bigp");
   bp.addEventListener("touchstart", e => { x0 = e.touches[0].clientX; }, {passive:true});
   bp.addEventListener("touchend", e => { const d = e.changedTouches[0].clientX - x0; if (Math.abs(d) > 45) showShot(shot + (d < 0 ? 1 : -1)); }); }
-document.querySelectorAll(".ph2").forEach(pc => {
-  let dx0 = 0, dy0 = 0, moved = false;
-  pc.addEventListener("pointerdown", e => { dx0 = e.clientX; dy0 = e.clientY; moved = false; });
-  pc.addEventListener("pointermove", e => { if (e.buttons && Math.hypot(e.clientX - dx0, e.clientY - dy0) > 6) moved = true; });
-  pc.addEventListener("click", () => { if (!moved) openAlbum(pc.dataset.id); });
-  pc.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openAlbum(pc.dataset.id); } });
-});
-
-/* ---------- draggable mirror photos ---------- */
-document.querySelectorAll(".ph2").forEach(pc => {
-  let sx0, sy0, ox, oy, on = false;
-  pc.addEventListener("pointerdown", e => { if (innerWidth <= 820) return; on = true; pc.classList.add("drag"); pc.setPointerCapture(e.pointerId); sx0 = e.clientX; sy0 = e.clientY; ox = +(pc.dataset.ox||0); oy = +(pc.dataset.oy||0); });
-  pc.addEventListener("pointermove", e => { if (!on) return; const g = pc.parentElement, dx = clamp(ox + e.clientX - sx0, 6 - pc.offsetLeft, g.clientWidth - pc.offsetWidth - pc.offsetLeft - 6), dy = clamp(oy + e.clientY - sy0, 12 - pc.offsetTop, g.clientHeight - pc.offsetHeight - pc.offsetTop - 6); pc.style.translate = `${dx}px ${dy}px`; pc.dataset.nx = dx; pc.dataset.ny = dy; });
-  const end = () => { if (!on) return; on = false; pc.classList.remove("drag"); pc.dataset.ox = pc.dataset.nx||0; pc.dataset.oy = pc.dataset.ny||0; };
-  pc.addEventListener("pointerup", end); pc.addEventListener("pointercancel", end);
-});
+document.querySelectorAll("#glass [data-id]").forEach(b => b.addEventListener("click", () => openAlbum(b.dataset.id)));
 
 /* ---------- applause ---------- */
 let claps = 0;
