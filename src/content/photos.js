@@ -16,5 +16,5 @@ window.PHOTOS = [
   {id:"tr-new",    section:"trailers", src:"", alt:"New-customer campaign creative"},
   {id:"tr-tbc",    section:"trailers", src:"photos/stall.jpg", alt:"Treasure Box Club pop-up stall"},
   {id:"tr-thoda",  section:"trailers", src:"", alt:"Thoda Extra launch post"},
-  {id:"tr-thread", section:"trailers", src:"", alt:"THREADBACK presentation"}
+  {id:"tr-thread", section:"trailers", src:"", alt:"Case competition presentation"}
 ];

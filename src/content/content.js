@@ -9,12 +9,12 @@ window.SHOW = {
     audit: "https://business-bloom-scan.lovable.app/"
   },
   hero: {
-    openTo: "Open to: Founder’s Office · Chief of Staff · Program · Growth marketing",
+    openTo: "Open to: Category Management · Brand Management · Founder’s Office · Growth Marketing",
     pitch: "I build things from zero, <em>then make them grow.</em>",
     lede: "4 years in growth, strategy and operations. Last at <strong>District (Zomato)</strong>, where I built a new category. Founder of my own D2C brand.",
     stats: [["100×","GMV in 10 months","district"],["1,000+","go-lives in 6 months","district"],["30%","monthly revenue growth","grd"],["₹5L+","in 2 months, my own brand","tbc"]],
     brandsLabel: "Worked at, with and on",
-    brands: ["district","zomato","kpmg","grd","wow","asi","skillarena","bird","tbc","thoda"] /* ids from src/art/logos.js */
+    brands: ["district","zomato","nestle","kpmg","canon","wow","grd","imagicaa","timezone","asi","mystery","skillarena","bird","tbc","thoda"] /* ids from src/art/logos.js */
   },
   bring: {
     title: "Why add me <em>to your team.</em>",
@@ -57,16 +57,16 @@ window.SHOW = {
      line:"Kept operations running through a large media merger.", m:[["200+","Chartered Accountants trained"]]}
   ],
   internships: [
-    {id:"skillarena", h:"SkillArena Technologies", p:"Business Development Manager, 2021. Lead pipeline rebuild, 50% revenue growth, team of 10."},
+    {id:"skillarena", h:"SkillArena Technologies", p:"Business Development Manager, 2021. Led pipeline rebuild, 50% revenue growth, team of 10."},
     {id:"bird", plus:"amazon", h:"Bird Exim LLP", p:"Marketing Intern, 2020–21. Led the Amazon launch and doubled marketplace sales."}
   ],
   trailers: {
     title: "Growth work <em>that moved numbers.</em>",
     cards: [
       {t:"Steal of the Week", at:"District", logos:["district"], bars:[1,10], big:"10×", unit:"order rate in 9 weeks", line:"A weekly deal that gave a new category its rhythm."},
+      {t:"Competition", at:"NMIMS Mumbai", logos:["nmims"], podium:2, big:"2nd", unit:"out of 12+ finalist teams", line:"Last Marketer Standing, a national case competition. 400+ applications, multiple rounds."},
       {t:"Loyalty events and perks", at:"Zomato", logos:["zomato"], bars:[100,115], big:"15%", unit:"more repeat engagement", line:"Built from customer insights with data and marketing teams."},
-      {t:"Amazon marketplace launch", at:"Bird Exim", logos:["bird","amazon"], bars:[1,2], big:"2×", unit:"Amazon sales", line:"Led the launch, competitor analysis and pricing."},
-      {t:"THREADBACK", at:"NMIMS Mumbai case competition", logos:["nmims"], podium:2, big:"2nd", unit:"nationally", line:"Last Marketer Standing, team The Drama Company."}
+      {t:"Amazon marketplace launch", at:"Bird Exim", logos:["bird","amazon"], bars:[1,2], big:"2×", unit:"Amazon sales", line:"Led the launch, competitor analysis and pricing."}
     ]
   },
   interval: {
@@ -77,7 +77,7 @@ window.SHOW = {
        pres:"Indianwear brand · Venture Initiation Programme", t:"Thoda Extra", tl:"“Wear Indian. Stay You.”",
        stats:[["100+","people surveyed, 5 segments"],["61%","CM1 on the hero kurti"]],
        p:"Affordable Indianwear: original-print sarees and short kurtis.", link:"deck", cta:"Read the GTM deck"},
-      {bg:"#ffd98a", run:["Own brand","2 months"], stamp:"founder", img:"tbc-stall", logo:"tbc",
+      {bg:"#ffd98a", run:["D2C venture","Sep ’26"], stamp:"project", img:"tbc-stall", logo:"tbc",
        pres:"D2C gifting & home decor", t:"Treasure Box Club", tl:"“CEO on paper. Everything else, too.”",
        stats:[["₹5L+","revenue in 2 months"],["53%+","margins"],["₹70K+","in one day at DLF CyberHub"],["4","channels: site, Insta, Meta ads, stalls"]],
        link:"instagram", cta:"See it on Instagram"},
@@ -98,7 +98,7 @@ window.SHOW = {
       ["<em>₹5L+</em> in two months, at <em>53%</em> margins, from scratch.","Treasure Box Club"],
       ["<em>30% MoM</em> revenue growth by fixing the supplier side.","GRD Corporate Events · 2023–24"],
       ["Top 10 of <em>100+ teams</em> at the National School of Drama.","21st Bharat Rang Mahotsav"],
-      ["<em>2nd</em> nationally. Last Marketer Standing.","Case competition · NMIMS Mumbai"]
+      ["<em>2nd</em> out of 12+ finalist teams. Last Marketer Standing.","Case competition · NMIMS Mumbai"]
     ],
     stubs: [
       ["Masters’ Union PGP, Technology & Business Management, merit scholarship (top 25%)","2026–27","mu"],
@@ -117,7 +117,7 @@ window.SHOW = {
   },
   rehearsal: {
     title: "What I’m <em>learning now.</em>",
-    sub: "Core brand marketing is new to me as a job. I’m learning it through live projects and cases.",
+    sub: "I’ve run the Steal of the Week campaign at District, Bird Exim’s Amazon launch, Instagram and Meta ads for Treasure Box Club, and my own brand analyses. Now I’m learning how the whole business fits together, from marketing and finance to AI products.",
     sheet: "PGP in Technology & Business Management",
     items: [["Growth and marketing analytics"],["Media planning"],["Campaign planning"],["Financial modelling"],["AI products"]],
     itemTodo: "[TODO: course project link]",
@@ -127,11 +127,11 @@ window.SHOW = {
   },
   call: {
     title: "Hiring? <em>Let’s talk.</em>",
-    text: "I’m looking for Founder’s Office, Chief of Staff, program and growth marketing roles."
+    text: "I’m looking for roles in Category Management, Brand Management, Founder’s Office and Growth Marketing."
   },
   bill: {
     title: "I build things from zero, <em>then make them grow.</em>",
-    sub: "All-rounder across growth, strategy, operations and marketing-led growth. MBA at Masters’ Union. Theatre kid at heart.",
+    sub: "All-rounder across growth, strategy, operations and marketing-led growth. PGP in Technology & Business Management at Masters’ Union. Theatre kid at heart.",
     stats: [["100×","GMV in 10 months, District (Zomato)"],["₹5L+","in 2 months, my own venture, 53% margins"],["1,000+","go-lives from a playbook I wrote"]],
     cast: [["district","Growth & Ops"],["zomato","Retention & CX"],["grd","Strategy & Ops"],["kpmg","Risk advisory"],["tbc","Founder"],["thoda","Co-founder"]],
     also: "Selected to perform at National School of Drama · Best Script, SRM · ukulele · a diary kept since 2012"
