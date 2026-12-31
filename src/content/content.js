@@ -28,7 +28,7 @@ window.SHOW = {
     kick: "Beyond work",
     title: "Theatre taught me <em>to hold a room.</em>",
     line: "I notice things, then I do something about them. Sometimes I build a *category* around them, sometimes a *business,* sometimes a *campaign,* and sometimes I just put them on *stage.*",
-    mirrorNote: "Nukkad natak: no stage, no mic, no second take. Drag the photos around.",
+    mirrorNote: "Nukkad natak: no stage, no mic, no second take. Tap a photo to open the album.",
     facts: [["100+","teams, and ours was picked to perform at the National School of Drama","nsd"],["10+","national theatre festivals won"],["200+","participants in the festival I ran"],["₹50K","raised in sponsorships"]],
     /* Side-scroll cards. Add {photo:"id"} from photos.js to show a picture instead of the drawing. */
     outsideTitle: "More from <em>outside work.</em>",
@@ -81,7 +81,7 @@ window.SHOW = {
        pres:"D2C gifting & home decor", t:"Treasure Box Club", tl:"“CEO on paper. Everything else, too.”",
        stats:[["₹5L+","revenue in 2 months"],["53%+","margins"],["₹70K+","in one day at DLF CyberHub"],["4","channels: site, Insta, Meta ads, stalls"]],
        link:"instagram", cta:"See it on Instagram"},
-      {bg:"#bcd3ff", run:["Live app","Sep ’26"], stamp:"built it", big:"AI<em>.</em>",
+      {img:"growth-audit", bg:"#bcd3ff", run:["Live app","Sep ’26"], stamp:"built it", big:"AI<em>.</em>",
        pres:"AI growth-audit web app", t:"Growth Audit AI", tl:"“Your website, reviewed by a critic who wants you to win.”",
        p:"Audits a website and Instagram, then returns a ranked fix list and a 30-day growth plan.", link:"audit", cta:"Try it live"}
     ]
